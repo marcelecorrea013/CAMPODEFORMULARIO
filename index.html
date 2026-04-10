@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca de Endereço - ViaCEP</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cadastro de Endereço</h1>
+        <form id="address-form">
+            <label for="cep">CEP:</label>
+            <input type="text" id="cep" maxlength="8" placeholder="00000000" required>
+            
+            <label for="logradouro">Rua:</label>
+            <input type="text" id="logradouro" readonly>
+            
+            <label for="bairro">Bairro:</label>
+            <input type="text" id="bairro" readonly>
+            
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade" readonly>
+            
+            <label for="numero">Número:</label>
+            <input type="text" id="numero">
+        </form>
+    </div>
+    <script src="scripts.js"></script> 
+</body>
+</html>
